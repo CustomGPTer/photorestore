@@ -12,12 +12,28 @@
 
 Photo Restore repairs scratches, dust and fading in old photos and scans on your phone. One tap fixes only the damage, brings back faded black-and-white, sepia and colour prints and leaves clean photos alone, with Compare, Undo, manual tools, projects and batch restore. No internet permission.
 
-- One-touch restore finds scratches and dust specks and fills only those pixels
-- Brings back faded black-and-white, sepia and colour prints and takes out yellow casts
-- Preservation and Creative modes, Original / Result / Compare views and full Undo
-- Manual tools for healing, red-eye, face detail, noise and colour balance
-- Your original is never changed; save a full-resolution copy as JPEG or PNG
-- No internet permission, no adverts, no tracking
+### One-touch restore
+
+- **Scratches and dust:** Finds thin scratches and dust specks and fills only those pixels from the clean ones around them. Nothing else in the photo changes.
+- **Fading and colour:** Lifts faded black-and-white, keeps sepia's tone and takes the yellow cast out of colour prints.
+- **Grain only when needed:** Grain is reduced only where the photo is actually noisy.
+- **Two modes:** Preservation is careful; Creative goes further.
+- **Compare and undo:** Original, Result and a sliding Compare view, and one Undo removes the whole pass.
+
+### Manual tools
+
+- **Repair:** Scratch, crease, dust, stains, yellowing and grain.
+- **Faces and detail:** Face detail, red-eye, sharpening and enlargement.
+- **Tone:** Fading, black-and-white, exposure, darken and an optional creative tint.
+- **Brush and heal:** Paint repairs exactly where you want them, with a live preview.
+- **Geometry:** Straighten, rotate, crop and correct perspective.
+
+### Projects and export
+
+- **Projects:** Every photo keeps its full history, so a restore can be revisited later.
+- **Batch studio:** Restore a set of photos in one go.
+- **Full resolution:** Save as JPEG or PNG at full size. Large scans and TIFF files are supported.
+- **Honest labels:** Saved copies can note that the photo was restored.
 
 ## Download the Photo Restore APK
 
