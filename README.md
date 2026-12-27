@@ -34,6 +34,7 @@ Photo Restore repairs scratches, dust and fading in old photos and scans on your
 - **Batch studio:** Restore a set of photos in one go.
 - **Full resolution:** Save as JPEG or PNG at full size. Large scans and TIFF files are supported.
 - **Honest labels:** Saved copies can note that the photo was restored.
+- **Eleven languages:** English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese. Pick one in Settings > Language, or choose Automatic to follow your phone.
 
 ## Download the Photo Restore APK
 
